@@ -1,0 +1,16 @@
+[2026-11-26 07:32:15] EVENT=RoomAllocated USER_ID=5 TO=student1@uoc.edu.pk | Room A-101 has been allocated to Kinza Masood.
+[2026-11-26 07:32:15] EVENT=RoomAllocated USER_ID=6 TO=student2@uoc.edu.pk | Room A-102 has been allocated to Ayesha Touqeer.
+[2026-11-26 07:32:15] EVENT=RoomAllocated USER_ID=7 TO=student3@uoc.edu.pk | Room B-201 has been allocated to Asma Shahid.
+[2026-11-26 07:32:15] EVENT=RoomAllocated USER_ID=0 TO=n/a | Room B-201 has been allocated to Arooba Khalid.
+[2026-11-26 07:32:15] EVENT=PaymentRecorded USER_ID=5 TO=student1@uoc.edu.pk | Payment of PKR 25,000.00 received for "Fall 2026 Hostel Fee" (Receipt: RCP-20261126-CD3DE3, Status: Paid).
+[2026-11-26 07:32:15] EVENT=PaymentRecorded USER_ID=6 TO=student2@uoc.edu.pk | Payment of PKR 10,000.00 received for "Fall 2026 Hostel Fee" (Receipt: RCP-20261126-AD7B06, Status: Partial).
+[2026-11-26 07:32:15] EVENT=ComplaintStatusChanged USER_ID=5 TO=student1@uoc.edu.pk | Complaint #1 ("Ceiling fan noise") status updated to Resolved.
+[2026-11-26 07:32:15] EVENT=ComplaintStatusChanged USER_ID=6 TO=student2@uoc.edu.pk | Complaint #2 ("Slow Wi-Fi in Block A") status updated to In Progress.
+[2026-11-26 07:47:14] EVENT=RoomAllocated USER_ID=10 TO=smokestu_1795675634@uoc.edu.pk | Room SMK-FULL-1795675634 has been allocated to Smoke Test Student.
+[2026-11-26 07:47:14] EVENT=PaymentRecorded USER_ID=10 TO=smokestu_1795675634@uoc.edu.pk | Payment of PKR 400.00 received for "Smoke Test Fee" (Receipt: RCP-20261126-2F15E4, Status: Partial).
+[2026-11-26 07:47:14] EVENT=PaymentRecorded USER_ID=10 TO=smokestu_1795675634@uoc.edu.pk | Payment of PKR 600.00 received for "Smoke Test Fee" (Receipt: RCP-20261126-E3A536, Status: Paid).
+[2026-11-26 07:47:14] EVENT=ComplaintStatusChanged USER_ID=10 TO=smokestu_1795675634@uoc.edu.pk | Complaint #5 ("Smoke Wi-Fi test") status updated to Resolved.
+[2026-11-28 14:56:20] EVENT=RoomAllocated USER_ID=11 TO=smokestu_1795874180@uoc.edu.pk | Room SMK-FULL-1795874180 has been allocated to Smoke Test Student.
+[2026-11-28 14:56:20] EVENT=PaymentRecorded USER_ID=11 TO=smokestu_1795874180@uoc.edu.pk | Payment of PKR 400.00 received for "Smoke Test Fee" (Receipt: RCP-20261128-E4F0CF, Status: Partial).
+[2026-11-28 14:56:20] EVENT=PaymentRecorded USER_ID=11 TO=smokestu_1795874180@uoc.edu.pk | Payment of PKR 600.00 received for "Smoke Test Fee" (Receipt: RCP-20261128-9EE143, Status: Paid).
+[2026-11-28 14:56:20] EVENT=ComplaintStatusChanged USER_ID=11 TO=smokestu_1795874180@uoc.edu.pk | Complaint #6 ("Smoke Wi-Fi test") status updated to Resolved.
